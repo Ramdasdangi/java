@@ -11,4 +11,7 @@ public class test {
 
         int ex= 4/3*43 ;
         System.out.println(ex);
+
+        int RAm= 5;
+        System.out.println(RAm);
     }}

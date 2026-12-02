@@ -40,7 +40,7 @@ public class minimumGifts {
                 ans +=gift;
 
             System.out.println("Total minimum gifts required is : "+ans);
-            
+
             t--;
         }
 
